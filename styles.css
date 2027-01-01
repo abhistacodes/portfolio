@@ -3,10 +3,10 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 
 /* Warm nude-red palette */
-:root{--bg:#f4e9e5;--panel:#fff8f5;--panel2:#f0dfda;--text:#3b2425;--muted:#80696a;--line:rgba(105,57,55,.16);--cyan:#a64f4b;--blue:#c47b70}
+:root{--bg:#751c1c;--panel:#cb1d1a;--panel2:#b73a3a;--text:#3b2425;--muted:#80696a;--line:rgba(105,57,55,.16);--cyan:#a64f4b;--blue:#c47b70}
 body{background:var(--bg);color:var(--text)}
 .ambient-one{background:#d99a91;opacity:.22}.ambient-two{background:#bd7770;opacity:.16}
-.nav-wrap{background:rgba(244,233,229,.88);border-bottom-color:var(--line)}
+.nav-wrap{background:rgba(229, 244, 240, 0.88);border-bottom-color:var(--line)}
 .brand span,.nav-links a:hover,.text-link:hover{color:#a64f4b}.nav-links{color:#765d5d}.nav-cta{color:var(--text)}.menu-toggle{color:var(--text)}
 .eyebrow,.section-kicker,.hero-meta,.project-top,.project-footer span,.skill-group h3,.email-hint{color:#987b79}
 .status-dot{background:#a64f4b;box-shadow:0 0 12px rgba(166,79,75,.35)}
@@ -14,7 +14,7 @@ body{background:var(--bg);color:var(--text)}
 .hero-intro,.about-text,.project-content p,.contact-section p{color:var(--muted)}.hero-intro strong{color:var(--text)}
 .primary{background:#a64f4b;color:#fff8f5}.secondary{border-color:rgba(105,57,55,.25);color:var(--text)}.meta-line{background:#c8aaa4}
 .orbit{border-color:rgba(166,79,75,.22)}.orbit-b{border-color:rgba(196,123,112,.25)}
-.core-card{background:linear-gradient(145deg,#fff9f6,#ead8d2);border-color:rgba(137,78,72,.25);box-shadow:0 25px 80px rgba(93,48,45,.16)}
+.core-card{background:linear-gradient(145deg,#fff9f6,#ead8d2);border-color:rgba(137,78,72,.25);box-shadow:0 25px 80px rgba(255, 255, 255, 0.16)}
 .terminal-top{border-bottom-color:rgba(105,57,55,.15)}.terminal-top i{background:#c6a29a}.terminal-top span{color:#9b7c78}.terminal-code{color:#765e5d}.terminal-code b{color:#a64f4b}.terminal-code em{color:#bd7469}.terminal-comment{color:#a88d88}
 .float-tag{background:#fff8f5;border-color:rgba(105,57,55,.16);color:#765957;box-shadow:0 10px 30px rgba(93,48,45,.12)}
 .muted{color:#a88b87}.text-link,.project-footer a{color:#a64f4b}.heading-note{color:#9b817e}
