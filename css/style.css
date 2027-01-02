@@ -231,10 +231,10 @@
 /* Final sidebar proportions and translucent treatment */
 @media (min-width: 851px) {
   .section:not(.hero) {
-    margin-right: 32vw !important;
+    margin-right: 0vw !important;
   }
   .hero {
-    width: 68% !important;
+    width: 100% !important;
     margin-right: 32vw !important;
   }
   .hero-quicknav {
@@ -319,3 +319,111 @@
 }
 
 
+
+
+
+
+/* =========================================
+   FLOATING SIDEBAR - FINAL STYLING
+========================================= */
+
+.hero-quicknav {
+    position: fixed !important;
+    top: 50% !important;
+    right: 2vw !important;
+    left: auto !important;
+
+    width: 30vw !important;
+    max-width: 420px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    transform: translateY(-50%) !important;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+
+    z-index: 1000 !important;
+    overflow: visible !important;
+}
+
+/* Individual floating boxes */
+.hero-quicknav a {
+    position: relative;
+    display: flex !important;
+
+    min-height: 52px !important;
+    padding: 10px 20px !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    background: rgba(19, 23, 36, 0.07) !important;
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+
+    border: 1px solid rgba(168, 139, 232, 0.28) !important;
+    border-radius: 14px !important;
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.04) !important;
+
+    color: var(--cream);
+    transition: all 0.3s ease;
+}
+
+/* Individual border colours */
+.hero-quicknav a:nth-child(2),
+.hero-quicknav a:nth-child(5) {
+    border-color: rgba(89, 151, 123, 0.30) !important;
+}
+
+.hero-quicknav a:nth-child(3),
+.hero-quicknav a:nth-child(4) {
+    border-color: rgba(168, 139, 232, 0.30) !important;
+}
+
+/* Hover effect */
+.hero-quicknav a:hover,
+.hero-quicknav a:focus-visible {
+    background: rgba(52, 59, 112, 0.25) !important;
+    border-color: #a88be8 !important;
+    transform: translateX(-5px);
+}
+
+/* Tablet */
+@media (min-width: 621px) and (max-width: 850px) {
+    .hero-quicknav {
+        width: 30vw !important;
+        right: 2vw !important;
+    }
+}
+
+/* Mobile */
+@media (max-width: 620px) {
+    .hero-quicknav {
+        top: auto !important;
+        bottom: 12px !important;
+        right: 10px !important;
+
+        width: min(190px, 48vw) !important;
+        max-height: calc(100vh - 24px);
+
+        transform: none !important;
+        gap: 6px !important;
+        overflow-y: auto !important;
+    }
+
+    .hero-quicknav a {
+        min-height: 38px !important;
+        padding: 7px 12px !important;
+        font-size: 12px !important;
+        border-radius: 10px !important;
+    }
+}
