@@ -11,7 +11,6 @@
 .interest-list{display:flex;flex-wrap:wrap;gap:10px;}
 .interest-list span{display:inline-flex;align-items:center;border:1px solid rgba(126,139,190,.25);border-radius:7px;padding:11px 15px;background:rgba(27,39,49,.38);font-size:11px;color:#eadbd2;letter-spacing:.1px;}
 
-
 .projects{background:linear-gradient(110deg,rgba(38,57,85,.12),transparent 55%)}.kicker-note{float:right;color:#927d76;font-size:9px}.section-heading{display:flex;justify-content:space-between;align-items:end}.section-heading p{font-size:12px;line-height:1.8;color:var(--muted)}.project-filters{display:flex;gap:10px;margin:38px 0 25px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:#d8c8bf;padding:10px 17px;border-radius:25px;font:11px var(--sans);cursor:pointer}.filter.active,.filter:hover{background:var(--cream);color:#1a0809;border-color:var(--cream)}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project-card{border:1px solid rgba(126,139,190,.22);background:linear-gradient(145deg,rgba(35,25,28,.72),rgba(9,10,12,.92));border-radius:13px;padding:12px 12px 20px;transition:transform .25s,border-color .25s}.project-card:hover{transform:translateY(-7px);border-color:#8192df}.project-visual{height:190px;border-radius:8px;position:relative;overflow:hidden;margin-bottom:20px;background:#141923}.visual-tag{position:absolute;top:13px;left:14px;font-size:8px;letter-spacing:1.3px;color:#e8d2c8}.visual-math{background:radial-gradient(circle at 75% 70%,rgba(73,91,151,.48),transparent 45%),linear-gradient(135deg,#1a2030,#0d0e10)}.math-symbol{position:absolute;top:57px;left:30px;font:italic 35px var(--serif);color:#f1dfd3;transform:rotate(-8deg)}.math-symbol small{font-size:20px;color:#a9b8e8}.visual-doc{background:linear-gradient(135deg,#1a2030,#0d0e10)}.doc-sheet{position:absolute;left:28%;top:42px;width:105px;height:125px;background:#dfcfc1;padding:18px 12px;transform:rotate(7deg);box-shadow:0 10px 30px #090303}.doc-sheet i{display:block;height:4px;background:#71818a;margin:7px 0}.doc-sheet b{display:block;height:27px;background:#668a78;margin:8px 0}.doc-label{position:absolute;right:9%;bottom:27px;font:600 10px/1.6 var(--sans);letter-spacing:2px;color:#e9cfc2}.visual-face{background:radial-gradient(circle at 50% 40%,#57343a,#171115 60%)}.face-frame{position:absolute;inset:42px 30%;border:1px solid #a18ee5;display:grid;place-items:center}.face-shape{width:62px;height:86px;border-radius:48% 48% 40% 40%;background:linear-gradient(135deg,#607e91,#1a2030);box-shadow:0 0 25px #647bc9}.face-frame span{position:absolute;bottom:-18px;font-size:8px;letter-spacing:2px}.project-meta{display:flex;justify-content:space-between;color:#8e9bd0;font-size:8px;letter-spacing:1px}.project-card h3{font:600 25px/1.2 var(--serif);margin:13px 0}.project-card p{font-size:11px;line-height:1.8;color:#bbaaa2;min-height:60px}.project-card .text-link{margin-top:10px}.project-footnote{text-align:center;color:#8f7771;font-size:10px;margin-top:35px}
 .skills-layout{display:grid;grid-template-columns:.85fr 1.15fr;gap:12%}.skills-intro .lead{margin-top:25px}.muted{font-size:12px;line-height:1.8;color:#907e77;max-width:340px;margin-top:20px}.skill-group{padding:0 0 25px;margin-bottom:24px;border-bottom:1px solid var(--line)}.skill-group h3{font-size:9px;letter-spacing:2px;color:#8e9bd0;font-weight:500;margin:0 0 18px}.skill-list{display:flex;flex-wrap:wrap;gap:10px}.skill-list span{border:1px solid rgba(119,143,190,.28);border-radius:7px;padding:13px 16px;background:rgba(27,43,48,.32);font-size:11px;color:#eadbd2}.skills-bottom{display:flex;align-items:center;gap:18px;margin-top:48px;color:#9f8981;font-size:9px;letter-spacing:2px}.skills-bottom div{height:1px;background:var(--line);flex:1}
 .contact{padding-bottom:30px;background:radial-gradient(ellipse at 95% 80%,rgba(42,91,75,.15),transparent 35%)}.contact-grid{display:grid;grid-template-columns:1fr .8fr;gap:13%;padding-bottom:100px}.contact-copy .lead{margin-top:25px}.contact-details{display:grid;gap:17px;margin-top:45px}.contact-details a{font-size:12px;color:#d7c6bd}.contact-details span{color:var(--red2);display:inline-block;width:28px}.contact-form{display:flex;flex-direction:column}.contact-form label{font-size:9px;letter-spacing:1.5px;color:#9aa9d7;margin:0 0 9px}.contact-form input,.contact-form textarea{background:rgba(9,10,12,.72);border:1px solid rgba(113,139,183,.32);border-radius:7px;padding:14px;color:var(--cream);font:12px var(--sans);margin-bottom:21px;outline:none;resize:vertical}.contact-form input:focus,.contact-form textarea:focus{border-color:#8b9de7}.contact-form input::placeholder,.contact-form textarea::placeholder{color:#806d68}.contact-form .button{align-self:flex-start}.form-note{font-size:10px;color:#9a817a;margin-top:13px}footer{border-top:1px solid var(--line);padding:25px 0;display:flex;align-items:center;justify-content:space-between;color:#9d8881;font-size:8px;letter-spacing:1.3px}footer .brand{color:var(--cream)}footer small{font-size:8px}
@@ -166,5 +165,155 @@
     padding: 9px 12px !important;
     background: rgba(13, 16, 25, .96) !important;
     backdrop-filter: blur(12px);
+  }
+}
+
+
+/* Reserve a dedicated right-side rail for the fixed floating navigation.
+   Main page content stays in the left column and never runs underneath the boxes. */
+@media (min-width: 851px) {
+  .section:not(.hero) {
+    margin-right: 40vw !important;
+  }
+  .hero {
+    width: 60% !important;
+    margin-right: 40vw !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start !important;
+    justify-content: center;
+    padding-right: 5% !important;
+  }
+  .hero-copy {
+    width: 100% !important;
+    max-width: 760px;
+  }
+  .hero-quicknav {
+    right: 5.5% !important;
+    width: min(31vw, 470px) !important;
+  }
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .section-heading {
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+}
+@media (min-width: 621px) and (max-width: 850px) {
+  .section:not(.hero) {
+    margin-right: 38vw !important;
+  }
+  .hero {
+    width: 62% !important;
+    margin-right: 38vw !important;
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start !important;
+    padding-right: 4% !important;
+  }
+  .hero-copy { width: 100% !important; }
+  .hero-quicknav {
+    right: 3% !important;
+    width: 32vw !important;
+  }
+  .project-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 620px) {
+  /* On small screens the compact fixed menu sits at the bottom-right;
+     leave breathing room at the bottom so it does not cover page content. */
+  .section { margin-right: 0 !important; }
+  .hero { width: 100% !important; margin-right: 0 !important; }
+  body { padding-bottom: 225px; }
+}
+
+
+/* Final sidebar proportions and translucent treatment */
+@media (min-width: 851px) {
+  .section:not(.hero) {
+    margin-right: 32vw !important;
+  }
+  .hero {
+    width: 68% !important;
+    margin-right: 32vw !important;
+  }
+  .hero-quicknav {
+    position: fixed !important;
+    top: 50% !important;
+    right: 2vw !important;
+    width: 30vw !important;
+    max-width: none !important;
+    transform: translateY(-50%) !important;
+    z-index: 1000 !important;
+    background: transparent !important;
+  }
+}
+@media (min-width: 621px) and (max-width: 850px) {
+  .section:not(.hero) {
+    margin-right: 34vw !important;
+  }
+  .hero {
+    width: 66% !important;
+    margin-right: 34vw !important;
+  }
+  .hero-quicknav {
+    position: fixed !important;
+    top: 50% !important;
+    right: 2vw !important;
+    width: 30vw !important;
+    transform: translateY(-50%) !important;
+  }
+}
+.hero-quicknav a {
+  background: rgba(19, 23, 36, .20) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(151, 143, 205, .30) !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .08) !important;
+}
+.hero-quicknav a:nth-child(2),
+.hero-quicknav a:nth-child(5) {
+  border-color: rgba(89, 151, 123, .30) !important;
+}
+.hero-quicknav a:nth-child(3),
+.hero-quicknav a:nth-child(4) {
+  border-color: rgba(168, 139, 232, .30) !important;
+}
+.hero-quicknav a:hover,
+.hero-quicknav a:focus-visible {
+  background: rgba(52, 59, 112, .34) !important;
+}
+@media (max-width: 620px) {
+  .hero-quicknav {
+    width: min(30vw, 190px) !important;
+    right: 10px !important;
+  }
+  .hero-quicknav a {
+    background: rgba(19, 23, 36, .28) !important;
+  }
+}
+
+
+/* Refined floating sidebar: shorter boxes with a clearer translucent glass effect. */
+.hero-quicknav {
+  gap: 8px !important;
+}
+.hero-quicknav a {
+  min-height: 54px !important;
+  padding: 11px 20px !important;
+  background: rgba(19, 23, 36, .08) !important;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+.hero-quicknav a:hover,
+.hero-quicknav a:focus-visible {
+  background: rgba(52, 59, 112, .28) !important;
+}
+@media (max-width: 620px) {
+  .hero-quicknav { gap: 6px !important; }
+  .hero-quicknav a {
+    min-height: 38px !important;
+    padding: 7px 12px !important;
+    background: rgba(19, 23, 36, .09) !important;
   }
 }
