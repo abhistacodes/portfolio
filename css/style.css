@@ -17,3 +17,96 @@
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}.project-card[hidden]{display:none}
 @media(max-width:850px){.section{padding-left:6%;padding-right:6%}.hero-copy{width:75%}.hero-art{opacity:.55;width:60%}.project-grid{grid-template-columns:1fr 1fr}.section-heading{display:block}.section-heading p{margin-top:20px}.nav-links{gap:18px}.about-grid,.skills-layout{gap:7%}}
 @media(max-width:620px){.site-header{height:70px;padding:0 6%}.menu-toggle{display:flex;flex-direction:column;gap:5px;background:none;border:0;padding:10px}.menu-toggle span{width:24px;height:1px;background:var(--cream)}.nav-links{display:none;position:absolute;top:69px;left:0;width:100%;padding:25px 7%;background:#0d0e11;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:720px;padding-top:150px;align-items:flex-start}.hero-copy{width:100%}.hero h1{font-size:58px}.hero-art{width:100%;height:48%;top:48%;right:-20%;opacity:.38}.scroll-hint{margin-top:55px}.section{padding-top:90px;padding-bottom:80px}.about-grid,.skills-layout,.contact-grid{grid-template-columns:1fr;gap:35px}.about-panels{grid-template-columns:1fr;gap:28px;padding:28px 0}.about-panel,.about-panel+.about-panel{padding:0;border:0}.about-panel+.about-panel{border-top:1px solid var(--line);padding-top:28px}.about-panel h3{font-size:27px}.project-grid{grid-template-columns:1fr}.project-visual{height:210px}.section h2{font-size:46px}.contact-grid{padding-bottom:65px}.contact-form{margin-top:5px}footer{flex-wrap:wrap;gap:18px}footer p{order:3;width:100%}.hero-number{right:7%}}
+
+
+/* Home page: static section navigation replaces the header and mountain artwork. */
+.site-header { display: none !important; }
+.hero {
+  min-height: 760px;
+  padding-top: 155px;
+  padding-bottom: 90px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(300px, .78fr);
+  align-items: center;
+  gap: clamp(35px, 6vw, 100px);
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #344b86 0%, #a88be8 52%, #285c4a 100%);
+  opacity: .9;
+}
+.hero-copy { width: auto; min-width: 0; }
+.hero-quicknav {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-self: center;
+  padding: 8px 0;
+}
+.hero-quicknav a {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 24px;
+  border: 1px solid rgba(143, 151, 207, .42);
+  border-radius: 19px;
+  background: linear-gradient(110deg, rgba(18, 21, 31, .96), rgba(22, 23, 39, .94));
+  color: var(--cream);
+  font: 500 clamp(17px, 1.65vw, 24px) var(--sans);
+  letter-spacing: .7px;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.035), 0 12px 30px rgba(0,0,0,.16);
+  transition: border-color .2s ease, background .2s ease, color .2s ease;
+}
+.hero-quicknav a:nth-child(2),
+.hero-quicknav a:nth-child(5) { border-color: rgba(83, 132, 111, .42); }
+.hero-quicknav a:nth-child(3),
+.hero-quicknav a:nth-child(4) { border-color: rgba(151, 124, 211, .42); }
+.hero-quicknav a:hover,
+.hero-quicknav a:focus-visible {
+  color: #fff;
+  border-color: #a88be8;
+  background: linear-gradient(110deg, rgba(37, 44, 72, .98), rgba(43, 34, 67, .98));
+  outline: none;
+}
+.hero-quicknav a:focus-visible { outline: 2px solid #a88be8; outline-offset: 3px; }
+@media (max-width: 850px) {
+  .hero { grid-template-columns: minmax(0, 1fr) minmax(230px, .72fr); gap: 28px; }
+  .hero-quicknav a { min-height: 62px; }
+}
+@media (max-width: 620px) {
+  .hero {
+    min-height: auto;
+    padding-top: 145px;
+    padding-bottom: 75px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 42px;
+  }
+  .hero-copy { width: 100%; }
+  .hero-quicknav { gap: 9px; }
+  .hero-quicknav a { min-height: 56px; border-radius: 14px; font-size: 16px; }
+}
+
+
+/* FIX: keep the homepage introduction visible on initial load. */
+.hero .hero-copy.reveal {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
+.hero .hero-copy.reveal.visible {
+  opacity: 1 !important;
+  visibility: visible !important;
+  transform: none !important;
+}
